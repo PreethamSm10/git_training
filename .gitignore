@@ -1,0 +1,3 @@
+#doesnot shows the file we dont want others to see
+
+.env
